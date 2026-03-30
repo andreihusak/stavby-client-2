@@ -1,4 +1,11 @@
 {
+  "name": "stavby-client",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
   "dependencies": {
     "next": "^16.2.1",
     "nexty": "^0.0.1"
